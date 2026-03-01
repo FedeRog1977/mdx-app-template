@@ -1,8 +1,8 @@
 {
-  "name": "@mdx/next-app-template",
+  "name": "@mdx/app-template",
   "version": "0.0.0",
   "private": true,
-  "description": "MDX Next.js  Application",
+  "description": "MDX App Template",
   "type": "module",
   "scripts": {
     "build": "next build",
