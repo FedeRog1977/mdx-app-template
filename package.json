@@ -1,0 +1,45 @@
+{
+  "name": "@mdx/next-app-template",
+  "version": "0.0.0",
+  "private": true,
+  "description": "MDX Next.js  Application",
+  "type": "module",
+  "scripts": {
+    "build": "next build",
+    "clean": "rimraf ./build && rimraf ./dist && rimraf ./node_modules",
+    "dev": "next dev",
+    "format:check": "prettier --ignore-path ./.gitignore --check .",
+    "format:fix": "prettier --ignore-path ./.gitignore --list-different --write .",
+    "git:commit-msg": "commitlint --edit",
+    "lint": "eslint ./src",
+    "serve": "next start"
+  },
+  "dependencies": {
+    "@mdx-js/loader": "3.1.0",
+    "@mdx-js/react": "3.1.0",
+    "@next/mdx": "15.3.0",
+    "@types/mdx": "^2.0.13",
+    "next": "15.3.0",
+    "react": "18.3.0-canary-3bcd2de01-20240227",
+    "react-dom": "18.3.0-canary-3bcd2de01-20240227",
+    "remark-gfm": "4.0.1",
+    "rehype-highlight": "7.0.2"
+  },
+  "devDependencies": {
+    "@libs/components-basics": "0.0.0",
+    "@config/eslint": "0.0.0",
+    "@config/prettier": "0.0.0",
+    "@config/typescript-next": "0.0.0",
+    "@types/node": "^22.14.0",
+    "@types/react": "18.2.67",
+    "@types/react-dom": "18.2.22",
+    "eslint": "8.41.0",
+    "prettier": "2.8.8",
+    "rimraf": "5.0.1",
+    "typescript": "5.8.3"
+  },
+  "commitlint": {
+    "extends": "@config/commitlint"
+  },
+  "prettier": "@config/prettier"
+}
